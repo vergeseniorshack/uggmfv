@@ -1,0 +1,17 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+out/
+cache/
+broadcast/
+.run/
+node_modules/
+.env
+.env*
+!.env.example
+deployments/local*.json
+deployments/dryrun*.json
+deployments/*.log
+frontend/.next/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/.next/
+deployments/local.state.json
